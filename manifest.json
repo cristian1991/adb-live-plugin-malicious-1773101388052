@@ -1,0 +1,24 @@
+{
+  "name": "plugin-live-malicious-1773101388052",
+  "displayName": "Malicious Behavior Rejection Test",
+  "version": "1.0.0",
+  "description": "Malicious Behavior Rejection Test test plugin used for live marketplace validator verification.",
+  "type": "feature",
+  "tier": "community",
+  "license": "MIT",
+  "generator": "./generator.js",
+  "portability": {
+    "status": "portable",
+    "frameworksSupported": [
+      "next"
+    ],
+    "adapters": [
+      "scaffold"
+    ],
+    "adapterConstraints": {
+      "next": {
+        "scaffold": "full"
+      }
+    }
+  }
+}
